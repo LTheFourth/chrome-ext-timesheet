@@ -1,0 +1,43 @@
+{
+    "date": "2025-10-06",
+    "saveTimeCards": [
+        {
+            "WorkMinutes": 480,
+            "WorkDate": "2025-10-06",
+            "TimecardId": -675492598,
+            "Description": "",
+            "Timestamp": null,
+            "LocationId": null,
+            "Udf1": {
+                "NumericValue": null,
+                "TextValue": null,
+                "BooleanValue": null,
+                "DateValue": null,
+                "RelationValue": null
+            },
+            "Udf2": {
+                "NumericValue": null,
+                "TextValue": null,
+                "BooleanValue": null,
+                "DateValue": null,
+                "RelationValue": null
+            },
+            "ProjectId": 1499589,
+            "ProjectRateTypeId": 2680222,
+            "ProjectTaskId": 13301158,
+            "ProjectRoleId": 6697292
+        }
+    ],
+    "deleteTimeCards": [],
+    "saveTimeOffCards": [],
+    "deleteTimeOffCards": [],
+    "saveEstimates": [],
+    "deleteEstimates": [],
+    "projectTaskNotes": null,
+    "administratorComments": "",
+    "emailFlag": false,
+    "submitFlag": false,
+    "resourceId": 450021,
+    "nestTasksFlag": true,
+    "track": true
+}
